@@ -1,11 +1,11 @@
 {
     "name": "ratgdo",
-    "version": "0.0.2",
-    "description": "ratgdo for esphome",
+    "version": "1.3.3",
+    "description": "GRGDO1 RATGDO for esphome",
     "keywords": "ratgdo, esphome",
     "repository": {
         "type": "git",
-        "url": "https://github.com/ratgdo/esphome-ratgdo"
+        "url": "https://github.com/gelidusresearch/esphome-ratgdo"
     },
     "authors": [],
     "license": "GPLv3",
