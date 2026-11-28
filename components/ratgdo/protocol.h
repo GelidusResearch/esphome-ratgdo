@@ -19,6 +19,7 @@ namespace ratgdo {
         const uint32_t HAS_DOOR_CLOSE = 1 << 1; // has idempotent close door command
         const uint32_t HAS_DOOR_STOP = 1 << 2; // has idempotent stop door command
         const uint32_t HAS_DOOR_STATUS = 1 << 3;
+        const uint32_t HAS_TIME_TO_CLOSE = 1 << 4;
 
         const uint32_t HAS_LIGHT_TOGGLE = 1 << 10; // some protocols might not support this
 
@@ -37,6 +38,7 @@ namespace ratgdo {
             bool has_door_close() const { return this->value & HAS_DOOR_CLOSE; }
             bool has_door_stop() const { return this->value & HAS_DOOR_STOP; }
             bool has_door_status() const { return this->value & HAS_DOOR_STATUS; }
+            bool has_time_to_close() const { return this->value & HAS_TIME_TO_CLOSE; }
 
             bool has_light_toggle() const { return this->value & HAS_LIGHT_TOGGLE; }
 
@@ -47,7 +49,7 @@ namespace ratgdo {
 
             static uint32_t all()
             {
-                return HAS_DOOR_CLOSE | HAS_DOOR_OPEN | HAS_DOOR_STOP | HAS_DOOR_STATUS | HAS_LIGHT_TOGGLE | HAS_LOCK_TOGGLE;
+                return HAS_DOOR_CLOSE | HAS_DOOR_OPEN | HAS_DOOR_STOP | HAS_DOOR_STATUS | HAS_TIME_TO_CLOSE | HAS_LIGHT_TOGGLE | HAS_LOCK_TOGGLE;
             }
         };
 

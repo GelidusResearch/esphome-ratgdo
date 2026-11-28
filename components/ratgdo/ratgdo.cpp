@@ -646,7 +646,7 @@ namespace ratgdo {
             return;
         }
 
-        if (this->close_notification_enabled_ && *this->door_state == DoorState::OPEN) {
+        if (this->close_notification_enabled_ && this->protocol_->traits().has_time_to_close() && *this->door_state == DoorState::OPEN) {
                 this->saved_ttc_value_ = *this->time_to_close_;
                 this->set_time_to_close(1);
                 // Restore original TTC after door close ttc alarm timer period ~9s
